@@ -5,13 +5,10 @@ Tervetuloa sivustolle, jossa esitellään liuta hienoja Awesome WebAssembly koko
 ## Sovellukset
 
 - [Fabrice Bellard's x86 Emulator](https://copy.sh/v86/)
-    Emuloi selaimessasi PC:n
+    Emuloi selaimessasi erinäisiä järjestelmiä
 
-- [WebAssemby Fiddle](https://wasdk.github.io/WasmFiddle/)
-    Testaile WebAssembly-koodia verkossa
-
-- [Qt for WebAssembly Demo](https://www.qt.io/qt-for-webassembly)
-    Qt-sovelluksia, jotka toimivat selaimessa
+- [Pont](https://www.mattkeeter.com/projects/pont/)
+    Moninpeli tehty Rust:lla ja WebAssembly:lla
 
 ## Tietoa
 
